@@ -1,0 +1,28 @@
+header {
+    text-align: center;
+}
+
+main {
+    padding-top: 80px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 10px;
+}
+
+a {
+    text-decoration: none;
+    padding: 10px;
+    cursor: pointer;
+}
+
+nav a:hover {
+    background-color: orange;
+}
+
+.root-layout header nav a.active {
+    background-color: green;
+}

@@ -1,0 +1,32 @@
+.spacecraft {
+    display: flex;
+    border: 2px solid white;
+    padding: 10px;
+}
+
+.spacecraft__img {
+    border: 1px solid white;
+}
+
+.spacecraft__button {
+    background-color: gray;
+    padding: 10px;
+}
+
+.spacecraft__button:hover {
+    background-color: red;
+}
+
+.viewLink {
+    background-color: gray;
+    padding: 10px;
+}
+
+.viewLink:hover {
+    background-color: orange;
+}
+
+.spacecraft__name {
+    padding: 10px;
+}
+

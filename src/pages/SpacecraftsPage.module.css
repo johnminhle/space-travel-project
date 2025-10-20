@@ -1,0 +1,15 @@
+#spacecrafts {
+    display: flex;
+    padding: auto;
+    flex-direction: column;
+    border: 1px solid white;
+    text-align: center;
+}
+
+#constructionButton {
+    background-color: gray;
+}
+
+#constructionButton:hover {
+    background-color: green;
+}

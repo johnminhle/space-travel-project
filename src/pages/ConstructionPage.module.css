@@ -1,0 +1,27 @@
+#backButton {
+    background-color: gray;
+    padding: 10px;
+}
+
+#backButton:hover {
+    background-color: orange;
+}
+
+#formWrapper {
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+}
+
+#submitButton {
+    background-color: gray;
+    padding: 10px;
+}
+
+#submitButton:hover {
+    background-color: green;
+}
+
+form {
+    padding: 10px;
+}

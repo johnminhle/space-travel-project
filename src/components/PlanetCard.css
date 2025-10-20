@@ -1,0 +1,15 @@
+.planet {
+    border: 2px solid white;
+}
+
+.planet:hover {
+    border: 2px solid green;
+}
+
+.spacecrafts {
+    border: 2px solid white;
+}
+
+.spacecrafts:hover {
+    border: 2px solid green;
+}
